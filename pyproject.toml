@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-routing-segmentation"
+version = "0.1.0"
+description = "Efficient segmentation via token routing"
+requires-python = ">=3.9"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["token_routing*"]
+
+[tool.setuptools.package-data]
+token_routing = ["mask_config/*.yaml"]

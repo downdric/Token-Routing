@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+/data/
+/checkpoints/
+/outputs/
+.venv/
+*.pt
+*.pth
+*.bin
+*.safetensors
+.DS_Store
